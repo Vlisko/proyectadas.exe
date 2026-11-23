@@ -1,0 +1,17 @@
+body {
+    margin: 0;
+}
+
+#holiwi {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#holiwi video {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    filter: saturate(1.35);
+}
