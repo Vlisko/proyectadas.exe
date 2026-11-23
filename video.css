@@ -1,0 +1,33 @@
+body {
+    margin: 0;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+body::before {
+    content: "";
+    position: fixed;
+    inset: -16px;
+    z-index: -1;
+    background-image: url("gay.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: blur(4px);
+}
+#holiwi {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#holiwi video {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    filter: saturate(1.35);
+}
+background{
+    image: url(gay.png);
+}
