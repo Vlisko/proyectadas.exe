@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Reglas básicas para aprender a jugar al póker.">
+    <title>Poker</title>
+    <link rel="stylesheet" href="Poker.css">
+    <link rel="icon" href="favicom.png" type="image/png">
+</head>
+<body>
+    <main class="page">
+        <header class="hero">
+            <p class="eyebrow">Guía rápida</p>
+            <h1>Cómo jugar al póker</h1>
+            <p class="subtitle">Reglas básicas del Texas Hold’em, la variante más popular.</p>
+        </header>
+
+        <section class="card" aria-labelledby="rules-title">
+            <h2 id="rules-title">Así se juega una mano</h2>
+            <ol class="steps">
+                <li><span>1</span><div><strong>Se reparten las cartas.</strong><p>Cada jugador recibe dos cartas privadas. A su izquierda, dos jugadores ponen las apuestas obligatorias: la ciega pequeña y la ciega grande.</p></div></li>
+                <li><span>2</span><div><strong>Primera ronda de apuestas.</strong><p>En orden, cada jugador puede retirarse, igualar la apuesta vigente o subirla.</p></div></li>
+                <li><span>3</span><div><strong>Se descubre el flop.</strong><p>El crupier coloca tres cartas comunitarias boca arriba. Sigue una nueva ronda de apuestas.</p></div></li>
+                <li><span>4</span><div><strong>Llegan el turn y el river.</strong><p>Se descubre una cuarta carta comunitaria (turn) y después una quinta (river), con una ronda de apuestas tras cada una.</p></div></li>
+                <li><span>5</span><div><strong>Se comparan las manos.</strong><p>Si quedan varios jugadores, muestran sus cartas. Gana quien forme la mejor combinación de cinco cartas usando sus cartas privadas y las comunitarias.</p></div></li>
+            </ol>
+        </section>
+
+        <section class="hands" aria-labelledby="hands-title">
+            <h2 id="hands-title">Combinaciones, de mayor a menor</h2>
+            <div class="hand-grid">
+                <article class="hand-card">
+                    <span class="rank">01</span>
+                    <div><h3>Escalera real</h3><p>10, J, Q, K y A del mismo palo.</p></div>
+                </article>
+                <article class="hand-card">
+                    <span class="rank">02</span>
+                    <div><h3>Escalera de color</h3><p>Cinco cartas consecutivas del mismo palo.</p></div>
+                </article>
+                <article class="hand-card">
+                    <span class="rank">03</span>
+                    <div><h3>Póker</h3><p>Cuatro cartas del mismo valor.</p></div>
+                </article>
+                <article class="hand-card">
+                    <span class="rank">04</span>
+                    <div><h3>Full house</h3><p>Un trío y una pareja.</p></div>
+                </article>
+                <article class="hand-card">
+                    <span class="rank">05</span>
+                    <div><h3>Color</h3><p>Cinco cartas del mismo palo, no consecutivas.</p></div>
+                </article>
+                <article class="hand-card">
+                    <span class="rank">06</span>
+                    <div><h3>Escalera</h3><p>Cinco cartas consecutivas de distintos palos.</p></div>
+                </article>
+                <article class="hand-card">
+                    <span class="rank">07</span>
+                    <div><h3>Trío</h3><p>Tres cartas del mismo valor.</p></div>
+                </article>
+                <article class="hand-card">
+                    <span class="rank">08</span>
+                    <div><h3>Doble pareja</h3><p>Dos parejas de valores distintos.</p></div>
+                </article>
+                <article class="hand-card">
+                    <span class="rank">09</span>
+                    <div><h3>Pareja</h3><p>Dos cartas del mismo valor.</p></div>
+                </article>
+                <article class="hand-card">
+                    <span class="rank">10</span>
+                    <div><h3>Carta alta</h3><p>Si nadie tiene combinación, gana la carta más alta.</p></div>
+                </article>
+            </div>
+        </section>
+
+        <section class="card actions" aria-labelledby="actions-title">
+            <h2 id="actions-title">Acciones habituales</h2>
+            <div class="action-grid">
+                <p><strong>Pasar:</strong> no apostar y ceder el turno, solo si nadie ha apostado en esa ronda.</p>
+                <p><strong>Apostar:</strong> poner fichas en el bote cuando aún no hay una apuesta.</p>
+                <p><strong>Igualar:</strong> poner lo mismo que la apuesta actual para seguir en la mano.</p>
+                <p><strong>Subir:</strong> aumentar la apuesta actual.</p>
+                <p><strong>Retirarse:</strong> abandonar la mano y perder lo que ya se apostó.</p>
+            </div>
+        </section>
+
+        <aside class="warning">
+            <span aria-hidden="true">♠</span>
+            <p><strong>Recuerda:</strong> en Texas Hold’em puedes usar ambas, una o ninguna de tus cartas privadas para formar la mejor mano de cinco cartas.</p>
+        </aside>
+
+        <footer>
+            <p>Juega con responsabilidad: acuerda los límites antes de empezar y no apuestes dinero que no puedas permitirte perder.</p>
+        </footer>
+    </main>
+</body>
+</html>
