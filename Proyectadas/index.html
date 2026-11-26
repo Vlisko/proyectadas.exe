@@ -1,15 +1,42 @@
 <!DOCTYPE html>
-<html>
+<html lang="es">
     <head>
-        <title>Pagina principal</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Página principal</title>
         <link rel="stylesheet" href="principal.css">
     </head>
     <body>
-        <a href="poker.html"><img src="Poker.jpg"></a>
-        <a href="blackjack.html"><img src="Blackjack.jpg"></a>
-        <a href="Ruleta.html"><img src="Ruleta.jpg"></a>
+        <main class="contenedor">
+            <header class="cabecera">
+                <h1>Tutoriales de Casino</h1>
+                <p class="introduccion">
+                    Aquí te encontrarás con todo tipo de tutoriales para ganar y sobrevivir en el casino
+                </p>
+            </header>
 
-        <a href="Parking.html"><h1>Si</h1></a>
-        <a href="holiwi/Rick.html"><h1>NO</h1></a>
+            <div class="galeria">
+                <a href="poker.html" class="item-juego">
+                    <img src="Poker.jpg" alt="Poker">
+                    <span class="etiqueta">Póker</span>
+                </a>
+                <a href="blackjack.html" class="item-juego">
+                    <img src="Blackjack.jpg" alt="Blackjack">
+                    <span class="etiqueta">Blackjack</span>
+                </a>
+                <a href="Ruleta.html" class="item-juego">
+                    <img src="Ruleta.jpg" alt="Ruleta">
+                    <span class="etiqueta">Ruleta</span>
+                </a>
+            </div>
+
+            <section class="bloque-pregunta">
+                <h2 class="pregunta">¿Te gusta el casino?</h2>
+                <div class="botones">
+                    <a href="Parking.html" class="btn btn-si">Sí</a>
+                    <a href="holiwi/Rick.html" class="btn btn-no">NO</a>
+                </div>
+            </section>
+        </main>
     </body>
 </html>
