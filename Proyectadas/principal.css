@@ -24,7 +24,7 @@ header p {
     max-width: 720px;
     margin: 18px auto 0;
     color: #c9cbbd;
-    font-family: Arial, sans-serif;
+     font-family: Georgia, "Times New Roman", serif;
     font-size: 1.05rem;
     line-height: 1.55;
 }
@@ -34,13 +34,18 @@ body {
 		radial-gradient(circle at 15% 10%, rgba(185, 28, 28, 0.30), transparent 22rem),
 		linear-gradient(145deg, #06140d 0%, #0b2b1b 55%, #07130d 100%);
     color: white;
-    font-family: Arial, sans-serif;
+     font-family: Georgia, "Times New Roman", serif;
     min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
     padding: 30px;
 }
+h2{
+    color: #fff8df;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
 
 .contenedor {
     width: 100%;
@@ -139,10 +144,13 @@ body {
 
 .btn-si {
     background-color: #16a34a;
-    color: white;
+     color: white;
+    font-family: Georgia, "Times New Roman", serif;
 }
 
 .btn-no {
     background-color: #dc2626;
-    color: white;
+     color: white;
+    font-family: Georgia, "Times New Roman", serif;
 }
+
