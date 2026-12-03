@@ -15,14 +15,14 @@ body::before {
     background-repeat: no-repeat;
     filter: blur(4px);
 }
-#holiwi {
+#Proyectadas {
     min-height: 100vh;
     display: flex;
     align-items: center;
     justify-content: center;
 }
 
-#holiwi video {
+#Proyectadas video {
     display: block;
     max-width: 100%;
     height: auto;
