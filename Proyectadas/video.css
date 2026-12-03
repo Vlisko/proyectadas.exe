@@ -9,7 +9,7 @@ body::before {
     position: fixed;
     inset: -16px;
     z-index: -1;
-    background-image: url("ElFinSeAcerca.png");
+    background-image: url("imagenes/ElFinSeAcerca.png");
     background-size: 60%;
     background-position: center;
     background-repeat: no-repeat;
