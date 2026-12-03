@@ -1,0 +1,30 @@
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background:
+        radial-gradient(circle at 15% 10%, rgba(185, 28, 28, 0.30), transparent 22rem),
+		linear-gradient(145deg, #06140d 0%, #0b2b1b 55%, #07130d 100%); 
+}
+
+
+img {
+    display: block;
+}
+
+a{
+    display: inline-block;
+    margin: 0 0 10px;
+    padding: 6px 12px;
+    border: 1px solid #f7f1df;
+    border-radius: 999px;
+    color: #f7f1df;
+    font-family: Arial, sans-serif;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    text-decoration: none;
+    text-align: center;
+}
